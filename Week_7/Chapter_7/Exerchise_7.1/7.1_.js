@@ -15,6 +15,7 @@ let total = valueOne + valueTwo;
 let difference = valueOne - valueTwo; 
 let multiplication = valueOne * 2; 
 let division = valueTwo / 2; 
+
 console.log("Value One: " + valueOne); 
 console.log("Value Two: " + valueTwo); 
 console.log("Addition: " + total); 
